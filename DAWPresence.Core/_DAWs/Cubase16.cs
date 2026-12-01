@@ -7,7 +7,7 @@ public class Cubase16 : Daw
     [SetsRequiredMembers]
     public Cubase16()
     {
-        ProcessName = "Cubase16";
+        ProcessName = "Cubase 16";
         DisplayName = "Cubase 16";
         ImageKey = "image";
         ApplicationId = "1223993322243362898";
