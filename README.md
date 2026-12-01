@@ -51,7 +51,7 @@
 - Acid 10
 - Bitwig Studio
 - Cakewalk Sonar
-- Cubase (13-15)
+- Cubase (13-16)
 - Fender Studio Pro 8
 - FMOD Studio
 - LMMS
