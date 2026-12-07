@@ -161,6 +161,14 @@ public class DawWindowTitleTests
     public void FMODStudio_ParseProjectName(string title, string expected) =>
         new FMODStudio().ParseProjectName(title).ShouldBe(expected);
 
+    [Test]
+    public void LemonStudio_DoesNotReportAProjectName()
+    {
+        var daw = new LemonStudio();
+        daw.ParseProjectName("Lemon Studio Nightly").ShouldBeEmpty();
+        daw.GetProjectNameFromProcessWindow().ShouldBeEmpty();
+    }
+
     [TestCase("Nuendo 13 - MyProject", "MyProject")]
     public void SteinbergNuendo_ParseProjectName(string title, string expected) =>
         new SteinbergNuendo().ParseProjectName(title).ShouldBe(expected);
