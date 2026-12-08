@@ -54,6 +54,7 @@
 - Cubase (13-16)
 - Fender Studio Pro 8
 - FMOD Studio
+- Lemon Studio Nightly (Discord presence only; project names are not detected)
 - LMMS
 - Nuendo 13
 - Reaper
