@@ -184,6 +184,9 @@ public class DawWindowTitleTests
         new SteinbergNuendo15().ParseProjectName(title).ShouldBe(expected);
 
     [TestCase("MyProject.rpp - REAPER v7.0/win64", "MyProject.rpp")]
+    [TestCase("MyProject - REAPER v7.58 - EVALUATION LICENSE", "MyProject")]
+    [TestCase("MyProject - REAPER v7.58 - Registered to Someone", "MyProject")]
+    [TestCase("REAPER v7.58 - EVALUATION LICENSE", "")]
     public void Reaper_ParseProjectName(string title, string expected) =>
         new Reaper().ParseProjectName(title).ShouldBe(expected);
 
